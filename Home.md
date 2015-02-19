@@ -11,6 +11,6 @@ Technology stack ( so far )
 3. WildFly Application server
 4. SQLite -> planning to move to mysql.
 5. Eclipse Luna ( development IDE)
-6. Obviously core Java :)
+6. Obviously core Java - > JDK 1.8
 
 
